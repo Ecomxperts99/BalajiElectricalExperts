@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Electrical Experts - प्रोफेशनल इलेक्ट्रिशियन सेवाएं</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animate.css for Scroll Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        :root {
+            --primary: #FFD700; /* Electrical Yellow */
+            --dark: #1a1a1a;
+            --light: #ffffff;
+            --gray: #f4f4f4;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+            background-color: var(--light);
+        }
+
+        /* Utility Classes */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--dark);
+        }
+
+        .btn-primary:hover {
+            background: #e6c200;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background: #128C7E;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--dark);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--primary);
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links li a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+            animation: fadeInDown 1s;
+        }
+
+        .hero-content h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-weight: 400;
+            animation: fadeInUp 1s;
+        }
+
+        .hero-content p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Services Section */
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border: 1px solid var(--gray);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .service-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .price-tag {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #d4af37;
+            margin: 15px 0;
+            display: block;
+        }
+
+        /* About Section */
+        .about-flex {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 20px 20px 0 var(--primary);
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .inspection-badge {
+            background: var(--dark);
+            color: var(--primary);
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+
+        /* Why Choose Us */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .feature-item {
+            padding: 20px;
+            background: var(--gray);
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .feature-item i {
+            color: #25D366;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Floating WhatsApp */
+        .floating-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 999;
+            transition: var(--transition);
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+        }
+
+        /* Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: white;
+            width: 100%;
+            max-width: 500px;
+            padding: 40px;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo h2 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .footer-links h3 {
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2rem; }
+            .hero-content h2 { font-size: 1.2rem; }
+            .nav-links { display: none; }
+            .about-flex { flex-direction: column-reverse; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/917752829394" class="floating-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">Balaji Electrical Experts</div>
+            <ul class="nav-links">
+                <li><a href="#">मुख्य पृष्ठ</a></li>
+                <li><a href="#services">सेवाएं</a></li>
+                <li><a href="#about">हमारे बारे में</a></li>
+                <li><a href="#contact">संपर्क</a></li>
+            </ul>
+            <a href="tel:7752829394" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">कॉल करें</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1 class="animate__animated animate__fadeInDown">Balaji Electrical Experts</h1>
+            <h2 class="animate__animated animate__fadeInUp">आपके घर और व्यवसाय के लिए पेशेवर इलेक्ट्रिशियन सेवाएं</h2>
+            <p>हम सुरक्षित, विश्वसनीय और किफायती बिजली सेवाएं प्रदान करते हैं जिनमें होम वायरिंग, स्विचबोर्ड रिपेयर, पंखा इंस्टॉलेशन और इन्वर्टर सेटअप शामिल हैं।</p>
+            <div class="hero-btns">
+                <a href="tel:7752829394" class="btn btn-primary"><i class="fas fa-phone"></i> अभी कॉल करें</a>
+                <a href="https://wa.me/917752829394" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> व्हाट्सएप करें</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>हमारी सेवाएं</h2>
+                <p>हम हर प्रकार की बिजली की समस्याओं का सही समाधान करते हैं</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <i class="fas fa-bolt"></i>
+                    <h3>होम वायरिंग</h3>
+                    <p>संपूर्ण घर की नई वायरिंग और पुरानी फिटिंग को बदलने की सुविधा।</p>
+                    <span class="price-tag">₹1999 से शुरू</span>
+                    <button class="btn btn-primary open-booking" data-service="होम वायरिंग">बुक करें</button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <i class="fas fa-plug"></i>
+                    <h3>स्विचबोर्ड रिपेयर</h3>
+                    <p>खराब स्विच और बोर्ड की मरम्मत या नए बोर्ड लगवाने के लिए।</p>
+                    <span class="price-tag">₹299 से शुरू</span>
+                    <button class="btn btn-primary open-booking" data-service="स्विचबोर्ड रिपेयर">बुक करें</button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <i class="fas fa-fan"></i>
+                    <h3>पंखा इंस्टॉलेशन</h3>
+                    <p>सीलिंग फैन की नई फिटिंग और रिपेयरिंग का काम।</p>
+                    <span class="price-tag">₹249 से शुरू</span>
+                    <button class="btn btn-primary open-booking" data-service="पंखा इंस्टॉलेशन">बुक करें</button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <i class="fas fa-car-battery"></i>
+                    <h3>इन्वर्टर इंस्टॉलेशन</h3>
+                    <p>इन्वर्टर की वायरिंग और सुरक्षित सेटअप की सुविधा।</p>
+                    <span class="price-tag">₹499 से शुरू</span>
+                    <button class="btn btn-primary open-booking" data-service="इन्वर्टर इंस्टॉलेशन">बुक करें</button>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>लाइट इंस्टॉलेशन</h3>
+                    <p>LED लाइट और सजावटी लाइटों का प्रोफेशनल सेटअप।</p>
+                    <span class="price-tag">₹199 से शुरू</span>
+                    <button class="btn btn-primary open-booking" data-service="लाइट इंस्टॉलेशन">बुक करें</button>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>MCB और फ्यूज रिपेयर</h3>
+                    <p>बिजली के उपकरणों की सुरक्षा के लिए MCB रिपेयर सेवा।</p>
+                    <span class="price-tag">₹299 से शुरू</span>
+                    <button class="btn btn-primary open-booking" data-service="MCB और फ्यूज रिपेयर">बुक करें</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding" style="background: var(--gray);">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558403194-611308249627?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Electrician">
+                </div>
+                <div class="about-text">
+                    <div class="section-title" style="text-align: left;">
+                        <h2 style="padding-bottom: 10px; margin-left: 0;">Hariom Tiwari के बारे में</h2>
+                    </div>
+                    <p>Hariom Tiwari एक अनुभवी इलेक्ट्रिशियन हैं जिनके पास रेजिडेंशियल और कमर्शियल बिजली सेवाओं में वर्षों का अनुभव है। Balaji Electrical Experts के जरिए वे सुरक्षित और किफायती समाधान जैसे वायरिंग, रिपेयर और मेंटेनेंस सेवाएं प्रदान करते हैं।</p>
+                    <div class="inspection-badge">विजिटिंग चार्ज: मात्र ₹199</div>
+                    
+                    <div class="features-grid" style="margin-top: 30px;">
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><p>अनुभवी एक्सपर्ट</p></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><p>तेज़ सर्विस</p></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><p>सही कीमत</p></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><p>आज ही सेवा</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section id="contact" class="section-padding">
+        <div class="container text-center" style="text-align: center;">
+            <div class="section-title">
+                <h2>संपर्क करें</h2>
+                <p>हम आपकी सहायता के लिए तैयार हैं</p>
+            </div>
+            <div style="font-size: 1.5rem; margin-bottom: 30px;">
+                <p><i class="fas fa-phone-alt" style="color: var(--primary);"></i> 7752829394</p>
+                <p><i class="fas fa-map-marker-alt" style="color: var(--primary);"></i> सर्विस एरिया: आपके पूरे शहर में</p>
+            </div>
+            <div class="hero-btns">
+                <a href="tel:7752829394" class="btn btn-primary">अभी कॉल करें</a>
+                <a href="https://wa.me/917752829394" class="btn btn-whatsapp" target="_blank">व्हाट्सएप मैसेज करें</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>Balaji Electrical Experts</h2>
+                    <p>बेहतरीन और सुरक्षित बिजली सेवाओं के लिए आज ही संपर्क करें। आपकी सुरक्षा हमारी प्राथमिकता है।</p>
+                </div>
+                <div class="footer-links">
+                    <h3>लिंक्स</h3>
+                    <ul>
+                        <li><a href="#">मुख्य पृष्ठ</a></li>
+                        <li><a href="#services">सेवाएं</a></li>
+                        <li><a href="#about">हमारे बारे में</a></li>
+                        <li><a href="#contact">संपर्क</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>संपर्क जानकारी</h3>
+                    <p>फोन: 7752829394</p>
+                    <p>व्हाट्सएप: 7752829394</p>
+                    <div style="margin-top: 20px;">
+                        <a href="tel:7752829394" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">अभी कॉल करें</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Balaji Electrical Experts. सर्वाधिकार सुरक्षित।</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content animate__animated animate__zoomIn">
+            <span class="close-modal">&times;</span>
+            <h2 style="margin-bottom: 20px; text-align: center;">सर्विस बुकिंग फॉर्म</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>नाम</label>
+                    <input type="text" id="userName" placeholder="अपना नाम लिखें" required>
+                </div>
+                <div class="form-group">
+                    <label>मोबाइल नंबर</label>
+                    <input type="tel" id="userPhone" placeholder="अपना नंबर लिखें" required>
+                </div>
+                <div class="form-group">
+                    <label>लोकेशन (एरिया)</label>
+                    <input type="text" id="userLocation" placeholder="अपना क्षेत्र लिखें" required>
+                </div>
+                <div class="form-group">
+                    <label>जरूरी सर्विस</label>
+                    <select id="userService">
+                        <option value="होम वायरिंग">होम वायरिंग</option>
+                        <option value="स्विचबोर्ड रिपेयर">स्विचबोर्ड रिपेयर</option>
+                        <option value="पंखा इंस्टॉलेशन">पंखा इंस्टॉलेशन</option>
+                        <option value="इन्वर्टर इंस्टॉलेशन">इन्वर्टर इंस्टॉलेशन</option>
+                        <option value="लाइट इंस्टॉलेशन">लाइट इंस्टॉलेशन</option>
+                        <option value="MCB रिपेयर">MCB रिपेयर</option>
+                        <option value="अन्य">अन्य</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-whatsapp" style="width: 100%;">सबमिट करें और व्हाट्सएप पर भेजें</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Modal Logic
+        const modal = document.getElementById('bookingModal');
+        const openBtns = document.querySelectorAll('.open-booking');
+        const closeBtn = document.querySelector('.close-modal');
+        const serviceSelect = document.getElementById('userService');
+
+        openBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const service = btn.getAttribute('data-service');
+                if(service) serviceSelect.value = service;
+                modal.style.display = 'flex';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target == modal) modal.style.display = 'none';
+        });
+
+        // WhatsApp Integration
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('userName').value;
+            const phone = document.getElementById('userPhone').value;
+            const location = document.getElementById('userLocation').value;
+            const service = document.getElementById('userService').value;
+
+            const message = `Hello Balaji Electrical Experts,
+
+Name: ${name}
+Mobile: ${phone}
+Location: ${location}
+Service: ${service}
+
+I want to book an electrician service.`;
+
+            const encodedMsg = encodeURIComponent(message);
+            const waLink = `https://wa.me/917752829394?text=${encodedMsg}`;
+            
+            window.open(waLink, '_blank');
+            modal.style.display = 'none';
+            this.reset();
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple Scroll Animations
+        window.addEventListener('scroll', () => {
+            const cards = document.querySelectorAll('.service-card');
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                if(rect.top < window.innerHeight - 100) {
+                    card.style.opacity = '1';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
